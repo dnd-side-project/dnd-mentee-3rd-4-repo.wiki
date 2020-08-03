@@ -8,3 +8,5 @@
 * [1주차](https://github.com/dnd-mentee-3rd/dnd-mentee-3rd-4-docs/wiki/1.2-1%EC%A3%BC%EC%B0%A8-%EA%B3%BC%EC%A0%9C) : 아이디어 구상, 기획서 작성, 요구사항 정리(개발), 디자인 직군 Task 제출(디자이너), 팀장 정하기, 팀별 모임 사진(온라인 회의/오프라인 회의)
 
 * [2주차](https://github.com/dnd-mentee-3rd/dnd-mentee-3rd-4-repo/wiki/1.3-2%EC%A3%BC%EC%B0%A8-%EA%B3%BC%EC%A0%9C) : 기술 스택 선정, 프로젝트 세팅, 아키텍쳐
+
+* [3주차](https://github.com/dnd-mentee-3rd/dnd-mentee-3rd-4-repo/wiki/3.-3%EC%A3%BC%EC%B0%A8-%EA%B3%BC%EC%A0%9C) : 스펙 구체화, 이슈생성 및 관리
