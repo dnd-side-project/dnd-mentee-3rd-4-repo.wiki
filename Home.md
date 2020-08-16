@@ -12,3 +12,8 @@
 * [3주차](https://github.com/dnd-mentee-3rd/dnd-mentee-3rd-4-repo/wiki/3.-3%EC%A3%BC%EC%B0%A8-%EA%B3%BC%EC%A0%9C) : 스펙 구체화, 이슈생성 및 관리
 
 * [4주차](https://github.com/dnd-mentee-3rd/dnd-mentee-3rd-4-repo/wiki/4.-4%EC%A3%BC%EC%B0%A8-%EA%B3%BC%EC%A0%9C) : 코딩 컨벤션 만들기, 코드 포멧팅 플러그인 설치, Git 컨벤션과 브랜치 전략 만들기
+
+* [5주차](https://github.com/dnd-mentee-3rd/dnd-mentee-3rd-4-repo/wiki/5.-5%EC%A3%BC%EC%B0%A8-%EA%B3%BC%EC%A0%9C) : 회고, 추후 계획
+
+
+
