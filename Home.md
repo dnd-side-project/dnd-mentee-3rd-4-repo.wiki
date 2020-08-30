@@ -15,5 +15,6 @@
 
 * [5주차](https://github.com/dnd-mentee-3rd/dnd-mentee-3rd-4-repo/wiki/5.-5%EC%A3%BC%EC%B0%A8-%EA%B3%BC%EC%A0%9C) : 회고, 추후 계획
 
+* [7주차](https://www.notion.so/dnd3rdteam4/7-52ab0e1a88d048679106d77e012e524a) : 배포 준비와 QA 
 
 
